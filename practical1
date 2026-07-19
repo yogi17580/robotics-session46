@@ -1,0 +1,10 @@
+int moisture = analogRead(A0);
+
+if(moisture < 400)
+{
+  digitalWrite(D1, HIGH);   // Pump ON
+}
+else
+{
+  digitalWrite(D1, LOW);    // Pump OFF
+}
